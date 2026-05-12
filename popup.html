@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英文内容增长诊断</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>英文内容增长诊断</h1>
+          <p>输入公司官网，自动判断英文内容能不能起、先做什么、怎么起步。</p>
+        </div>
+        <button id="analyzeBtn" class="primary">开始诊断</button>
+      </header>
+
+      <section class="inputRow">
+        <label>
+          公司官网
+          <input id="siteInput" type="url" placeholder="https://example.com" />
+        </label>
+      </section>
+
+      <section class="settings">
+        <label>
+          目标语言
+          <select id="langInput">
+            <option value="en" selected>英文</option>
+            <option value="zh">中文</option>
+          </select>
+        </label>
+        <label>
+          扫描深度
+          <select id="depthInput">
+            <option value="fast" selected>快速</option>
+            <option value="normal">完整</option>
+          </select>
+        </label>
+        <label>
+          页面数量
+          <input id="pageLimit" type="number" min="1" step="1" value="3" />
+        </label>
+      </section>
+
+      <section class="summary" id="summary">先填一个网站地址。</section>
+
+      <section id="results" class="results"></section>
+
+      <footer class="footer">
+        <button id="copyBtn" class="ghost" disabled>复制报告</button>
+        <button id="downloadBtn" class="ghost" disabled>下载 JSON</button>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

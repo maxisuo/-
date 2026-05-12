@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英文内容增长诊断</title>
+    <link rel="stylesheet" href="/web.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="brand">Content Growth Diagnosis</div>
+        <div class="heroGrid">
+          <div class="copy">
+            <h1>判断你的出海官网，是否具备英文内容增长基础。</h1>
+            <p>
+              输入公司官网，快速检查英文内容、博客结构、案例证明、定价入口和下一步优先级。
+            </p>
+          </div>
+
+          <form id="form" class="diagnosisBox">
+            <label for="site">公司官网</label>
+            <div class="formRow">
+              <input id="site" type="url" placeholder="https://example.com" required />
+              <button type="submit">生成诊断</button>
+            </div>
+            <p id="status" class="status">填入官网后开始。</p>
+          </form>
+        </div>
+      </section>
+
+      <section id="report" class="report hidden"></section>
+    </main>
+
+    <script src="/web.js"></script>
+  </body>
+</html>
