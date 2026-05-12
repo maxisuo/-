@@ -3,6 +3,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = __dirname;
+const PUBLIC_ROOT = path.join(ROOT, "public");
 const PORT = Number(process.env.PORT || 5173);
 
 const MIME = {
@@ -38,8 +39,8 @@ server.listen(PORT, () => {
 
 function resolveStaticPath(pathname) {
   const safePath = pathname === "/" ? "/index.html" : pathname;
-  const filePath = path.join(ROOT, safePath);
-  if (!filePath.startsWith(ROOT)) return null;
+  const filePath = path.join(PUBLIC_ROOT, safePath);
+  if (!filePath.startsWith(PUBLIC_ROOT)) return null;
   if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) return null;
   return filePath;
 }
